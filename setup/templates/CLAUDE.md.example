@@ -1,0 +1,25 @@
+# Project Name - Development Constitution
+
+## Stack and Architecture
+
+- Framework: [Your framework, e.g., Next.js 14+ App Router + Tailwind + TypeScript]
+- State management: [Your approach]
+- AI Engine: [If applicable]
+
+## UI Rules
+
+- Do not alter existing DOM structure or visual classes in frozen UI components.
+- Allowed changes: extend props, wire handlers, pass state, inject data.
+
+## Secrets Management
+
+- Secrets are managed via [your secrets tool, e.g., Infisical / Doppler / .env].
+- **Pull secrets:** `make secrets-pull`
+- **Push secrets:** `make secrets-push`
+- `.env.local` is gitignored. Never commit secrets.
+
+## Delivery Guardrails
+
+- Do not widen scope beyond the current task.
+- Keep edits minimal, composable, and validated by running the app.
+- One worktree = one task = one PR.
